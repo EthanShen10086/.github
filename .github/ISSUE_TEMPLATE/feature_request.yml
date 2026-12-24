@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an enhancement
+description: Suggest an enhancement for this repository or a linked product
 title: "[feat]: "
 labels: ["enhancement"]
 body:

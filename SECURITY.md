@@ -4,17 +4,20 @@
 
 **Do not** open public GitHub issues for security vulnerabilities across EthanShen10086 projects.
 
-Report privately via **[GitHub Private Vulnerability Reporting](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/configuring-private-vulnerability-reporting-for-a-repository)** on the **affected product repository**:
+Report privately on the **affected product repository** with [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability):
 
 1. Open the repository on GitHub
-2. Go to **Security** → **Report a vulnerability**
+2. Open the **Security and quality** tab
+3. Click **Report a vulnerability**
 
-Each maintained repository should enable private vulnerability reporting under **Settings → Security**.
+Maintainers should enable private vulnerability reporting under **Settings → Security and quality → Advanced Security**.
+
+If **Report a vulnerability** is unavailable, contact the maintainer listed in [CODEOWNERS](.github/CODEOWNERS) on GitHub and keep the details off public issues.
 
 ## Response SLA
 
 | Stage | Target |
-|-------|--------|
+| --- | --- |
 | Acknowledgment | 72 hours |
 | Initial triage | 7 days |
 | Fix or mitigation plan | 30 days (severity-dependent) |
