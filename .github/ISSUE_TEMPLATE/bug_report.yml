@@ -5,7 +5,9 @@ labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: Thanks for taking the time to report a bug.
+      value: >-
+        Thanks for taking the time to report a bug.
+        For security vulnerabilities, follow SECURITY.md and do not file a public issue.
   - type: input
     id: version
     attributes:

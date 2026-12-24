@@ -7,11 +7,13 @@ We pledge to make participation in our community a harassment-free experience fo
 ## Our standards
 
 Examples of positive behavior:
+
 - Using welcoming and inclusive language
 - Being respectful of differing viewpoints
 - Gracefully accepting constructive criticism
 
 Examples of unacceptable behavior:
+
 - Trolling, insulting/derogatory comments, and personal attacks
 - Public or private harassment
 - Publishing others' private information without permission
@@ -22,4 +24,4 @@ Report unacceptable behavior to the repository maintainers listed in CODEOWNERS.
 
 ## Attribution
 
-Adapted from the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1.
+Adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html), version 2.1.

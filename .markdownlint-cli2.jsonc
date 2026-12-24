@@ -1,0 +1,7 @@
+{
+  // Community health files and the profile README.
+  "config": {
+    "MD013": false,
+    "MD033": false
+  }
+}
